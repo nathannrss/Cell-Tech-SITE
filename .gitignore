@@ -20,3 +20,6 @@ build/
 
 # Arquivos de ambiente (variaveis secretas)
 .env
+
+# Pasta de arquivos de teste
+tests/
